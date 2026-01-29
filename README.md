@@ -47,9 +47,7 @@ bash run_train.sh
 
 ## Testing
 
-Pretrained model weights are available at the following link:
-
-👉 **[PRETRAINED WEIGHTS – TO BE ADDED]**
+Pretrained model weights are available at the following [GDrive link](https://drive.google.com/drive/folders/1MTfwGJ2l9SisEeMe2B8wYO9VlMhzj3-5?usp=sharing).
 
 Download the pretrained weights and place them in the following directory:
 

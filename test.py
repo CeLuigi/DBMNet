@@ -58,6 +58,7 @@ if __name__ == '__main__':
     parser.add_argument('-gpu', type=bool, default=True, help='use gpu or not')
     parser.add_argument('-b', type=int, default=16, help='batch size for dataloader')
     parser.add_argument('-num_class', type=int, default=22, help='the number of the classes')
+    parser.add_argument('-pretrain', default=True, help='whether the pretrain model is used')
     args = parser.parse_args()
 
     device = torch.device("cuda" if args.gpu else "cpu")
@@ -122,10 +123,7 @@ if __name__ == '__main__':
     labels = torch.cat(labels)
     preds = torch.cat(preds)
 
-    post = ""
-    if args.xdataset!=None:
-        post = "/" + args.xdataset
-    output_fn = ckpt_fn[:-4] + post
+    output_fn = ckpt_fn[:-4]
     if not os.path.exists(output_fn):
         os.makedirs(output_fn)
     with open(output_fn+'/labels.txt', 'w') as f:

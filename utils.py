@@ -221,7 +221,7 @@ def get_test_dataloader(dataset, batch_size=16, num_workers=2, shuffle=True):
     return test_loader
 
 
-def get_dataloader(data_path. dataset):
+def get_dataloader(data_path, dataset):
     """ return training dataloader
     Args:
         data_path: the path to the root of the dataset

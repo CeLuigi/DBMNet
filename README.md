@@ -1,4 +1,4 @@
-# Driver Behavior Monitoring Network (DBMNet) Source
+# Driver Behavior Monitoring Network (DBMNet)
 
 This repository contains the official PyTorch implementation of the method proposed in the paper:
 
@@ -9,6 +9,9 @@ The project focuses on robust distracted driver recognition using a multi-view, 
 - **Camera view classification** (3 views)
 
 and leverages **triplet-based metric learning** to improve generalization across drivers, viewpoints, and illumination conditions (day/night).
+
+
+![image](https://github.com/CeLuigi/DBMNet/tree/main/assets/training.png)
 
 ---
 

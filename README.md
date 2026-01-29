@@ -11,7 +11,7 @@ The project focuses on robust distracted driver recognition using a multi-view, 
 and leverages **triplet-based metric learning** to improve generalization across drivers, viewpoints, and illumination conditions (day/night).
 
 
-![image](https://github.com/CeLuigi/DBMNet/tree/main/assets/training.png)
+![image](/assets/training.png)
 
 ---
 

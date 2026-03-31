@@ -2,7 +2,7 @@
 
 This repository contains the official PyTorch implementation of the method proposed in the paper:
 
-**“Cross-Camera Distracted Driver Classification through Feature Disentanglement and Contrastive Learning”**
+**“Cross-Camera Distracted Driver Classification through Feature Disentanglement and Contrastive Learning”** ([PDF](https://doi.org/10.1109/TITS.2026.3675161))
 
 The project focuses on robust distracted driver recognition using a multi-view, multi-task learning framework. The proposed approach jointly learns:
 - **Driver action classification** (22 classes)
@@ -78,8 +78,9 @@ If you use this repository in your research or build upon it, please consider ci
 @article{celona2026cross,
   author    = {Celona, Luigi and Bianco, Simone and Napoletano, Paolo},
   title     = {Cross-Camera Distracted Driver Classification through Feature Disentanglement and Contrastive Learning},
-  journal   = {Under Review},
-  year      = {2024}
+  journal   = {IEEE Transactions on Intelligent Transportation Systems},
+  year      = {2026},
+  doi       = {10.1109/TITS.2026.3675161}
 }
 ```
 
